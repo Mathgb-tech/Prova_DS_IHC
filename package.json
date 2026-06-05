@@ -1,0 +1,29 @@
+{
+  "name": "ihc_novo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mathgb-tech/Prova_DS_IHC.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Mathgb-tech/Prova_DS_IHC/issues"
+  },
+  "homepage": "https://github.com/Mathgb-tech/Prova_DS_IHC#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.107.0",
+    "bcryptjs": "^3.0.3",
+    "jsonwebtoken": "^9.0.3"
+  },
+  "devDependencies": {
+    "vercel": "^54.9.1"
+  }
+}
