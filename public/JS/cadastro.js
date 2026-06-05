@@ -3,6 +3,11 @@ const perfil =
         "perfil"
     );
 
+const camposPaciente =
+    document.getElementById(
+        "camposPaciente"
+    );
+
 const camposPsicologo =
     document.getElementById(
         "camposPsicologo"
@@ -14,13 +19,25 @@ perfil.addEventListener(
 
     () => {
 
-        camposPsicologo.style.display =
-
+        if (
             perfil.value === "PSICOLOGO"
+        ) {
 
-                ? "block"
+            camposPaciente.style.display =
+                "none";
 
-                : "none";
+            camposPsicologo.style.display =
+                "block";
+        }
+
+        else {
+
+            camposPaciente.style.display =
+                "block";
+
+            camposPsicologo.style.display =
+                "none";
+        }
     }
 );
 
@@ -47,55 +64,104 @@ form.addEventListener(
                 "confirmarSenha"
             ).value;
 
-        if (senha !== confirmarSenha) {
+        if (
+            senha !== confirmarSenha
+        ) {
 
             alert(
-                "Senhas diferentes."
+                "As senhas não coincidem."
             );
 
             return;
         }
 
-        const body = {
+        let body;
 
-            nome:
-                document.getElementById(
-                    "nome"
-                ).value,
+        if (
+            perfil.value === "PACIENTE"
+        ) {
 
-            email:
-                document.getElementById(
-                    "email"
-                ).value,
+            body = {
 
-            telefone:
-                document.getElementById(
-                    "telefone"
-                ).value,
+                nome:
+                    document.getElementById(
+                        "nome"
+                    ).value,
 
-            dataNascimento:
-                document.getElementById(
-                    "dataNascimento"
-                ).value,
+                email:
+                    document.getElementById(
+                        "email"
+                    ).value,
 
-            senha,
+                telefone:
+                    document.getElementById(
+                        "telefone"
+                    ).value,
 
-            perfil:
-                perfil.value,
+                cpf:
+                    document.getElementById(
+                        "cpfPaciente"
+                    ).value,
 
-            crp:
-                document.getElementById(
-                    "crp"
-                )?.value,
+                dataNascimento:
+                    document.getElementById(
+                        "dataNascimento"
+                    ).value,
 
-            especialidade:
-                document.getElementById(
-                    "especialidade"
-                )?.value
-        };
+                endereco:
+                    document.getElementById(
+                        "endereco"
+                    ).value,
+
+                senha,
+
+                perfil:
+                    "PACIENTE"
+            };
+        }
+
+        else {
+
+            body = {
+
+                nome:
+                    document.getElementById(
+                        "nome"
+                    ).value,
+
+                email:
+                    document.getElementById(
+                        "email"
+                    ).value,
+
+                telefone:
+                    document.getElementById(
+                        "telefone"
+                    ).value,
+
+                cpf:
+                    document.getElementById(
+                        "cpfPsicologo"
+                    ).value,
+
+                crp:
+                    document.getElementById(
+                        "crp"
+                    ).value,
+
+                especialidade:
+                    document.getElementById(
+                        "especialidade"
+                    ).value,
+
+                senha,
+
+                perfil:
+                    "PSICOLOGO"
+            };
+        }
 
         const response =
-
             await fetch(
 
                 "/api/auth/register",
@@ -109,25 +175,29 @@ form.addEventListener(
                             "application/json"
                     },
 
-                    body: JSON.stringify(
-                        body
-                    )
+                    body:
+                        JSON.stringify(
+                            body
+                        )
                 }
             );
 
         const data =
             await response.json();
 
-        if (response.ok) {
+        if (
+            response.ok
+        ) {
 
             alert(
-                "Cadastro realizado!"
+                "Cadastro realizado com sucesso."
             );
 
             location.href =
                 "/login.html";
+        }
 
-        } else {
+        else {
 
             alert(
                 data.error

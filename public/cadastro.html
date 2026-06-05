@@ -3,103 +3,121 @@
 
 <head>
 
-<meta charset="UTF-8">
+    <meta charset="UTF-8">
 
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-<title>Cadastro</title>
+    <title>Cadastro</title>
 
-<link
-rel="stylesheet"
-href="./css/style.css">
+    <link rel="stylesheet"
+        href="./css/style.css">
 
 </head>
 
 <body>
 
-<div class="container">
+    <div class="container">
 
-<h1>Criar Conta</h1>
+        <h1>Criar Conta</h1>
 
-<form id="formCadastro">
+        <form id="formCadastro">
 
-<input
-type="text"
-id="nome"
-placeholder="Nome Completo"
-required>
+            <input
+                type="text"
+                id="nome"
+                placeholder="Nome Completo"
+                required>
 
-<input
-type="email"
-id="email"
-placeholder="Email"
-required>
+            <input
+                type="email"
+                id="email"
+                placeholder="Email"
+                required>
 
-<input
-type="text"
-id="telefone"
-placeholder="Telefone">
+            <input
+                type="text"
+                id="telefone"
+                placeholder="Telefone">
 
-<input
-type="date"
-id="dataNascimento">
+            <input
+                type="password"
+                id="senha"
+                placeholder="Senha"
+                required>
 
-<input
-type="password"
-id="senha"
-placeholder="Senha"
-required>
+            <input
+                type="password"
+                id="confirmarSenha"
+                placeholder="Confirmar Senha"
+                required>
 
-<input
-type="password"
-id="confirmarSenha"
-placeholder="Confirmar Senha"
-required>
+            <select id="perfil">
 
-<select id="perfil">
+                <option value="PACIENTE">
+                    Paciente
+                </option>
 
-<option value="PACIENTE">
+                <option value="PSICOLOGO">
+                    Psicólogo
+                </option>
 
-Paciente
+            </select>
 
-</option>
+            <!-- PACIENTE -->
 
-<option value="PSICOLOGO">
+            <div id="camposPaciente">
 
-Psicólogo
+                <input
+                    type="text"
+                    id="cpfPaciente"
+                    placeholder="CPF">
 
-</option>
+                <input
+                    type="date"
+                    id="dataNascimento">
 
-</select>
+                <input
+                    type="text"
+                    id="endereco"
+                    placeholder="Endereço">
 
-<div
-id="camposPsicologo"
-style="display:none">
+            </div>
 
-<input
-type="text"
-id="crp"
-placeholder="CRP">
+            <!-- PSICÓLOGO -->
 
-<input
-type="text"
-id="especialidade"
-placeholder="Especialidade">
+            <div
+                id="camposPsicologo"
+                style="display:none">
 
-</div>
+                <input
+                    type="text"
+                    id="cpfPsicologo"
+                    placeholder="CPF">
 
-<button type="submit">
+                <input
+                    type="text"
+                    id="crp"
+                    placeholder="CRP">
 
-Cadastrar
+                <input
+                    type="text"
+                    id="especialidade"
+                    placeholder="Especialidade">
 
-</button>
+            </div>
 
-</form>
+            <button type="submit">
 
-</div>
+                Cadastrar
 
-<script src="JS/cadastro.js"></script>
+            </button>
+
+        </form>
+
+    </div>
+
+    <script src="JS/cadastro.js"></script>
 
 </body>
 

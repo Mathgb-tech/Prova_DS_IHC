@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="./css/dashboard.css">
+
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <h2>PsicoManager</h2>
+
+        <ul>
+
+            <li>
+
+                <a href="dashboard.html">
+
+                    Início
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pacientes.html">
+
+                    Pacientes
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="agendamentos.html">
+
+                    Agendamentos
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="prontuarios.html">
+
+                    Prontuários
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <button id="logoutBtn">
+
+                    Sair
+
+                </button>
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <main>
+
+        <h1>Dashboard</h1>
+
+        <p id="usuarioInfo"></p>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Pacientes</h3>
+
+                <p id="totalPacientes">0</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Agendamentos Hoje</h3>
+
+                <p id="totalConsultas">0</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Prontuários</h3>
+
+                <p id="totalProntuarios">0</p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script type="module" src="JS/authGuard.js"></script>
+    <script type="module" src="JS/dashboard.js"></script>
+
+</body>
+
+</html>

@@ -63,6 +63,9 @@ export default class AuthService {
                             nome:
                                 body.nome,
 
+                            cpf:
+                                body.cpf,
+
                             telefone:
                                 body.telefone,
 
@@ -70,7 +73,10 @@ export default class AuthService {
                                 body.email,
 
                             data_nascimento:
-                                body.dataNascimento
+                                body.dataNascimento,
+
+                            endereco:
+                                body.endereco
                         });
 
                 if (error) {
@@ -95,6 +101,9 @@ export default class AuthService {
 
                             nome:
                                 body.nome,
+
+                            cpf:
+                                body.cpf,
 
                             telefone:
                                 body.telefone,
