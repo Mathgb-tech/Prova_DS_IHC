@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacientes</title>
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/pacientes.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h2>PsicoManager</h2>
+            <ul>
+                <li>
+                    <a href="dashboard.html"><i class="ph-fill ph-house"></i>Início</a>
+                </li>
+                <li>
+                    <p><i class="ph-fill ph-users"></i>Pacientes<i class="ph ph-caret-down"></i></p>
+                    <div class="dropdown">
+                        <a href="cadastrarPacientes.html"><i class="ph ph-user-plus"></i>Cadastrar paciente</a>
+                        <hr>
+                        <a href=""><i class="ph ph-list-bullets"></i>Lista de pacientes</a>
+                    </div>
+                </li>
+                <li>
+                    <p><i class="ph-fill ph-calendar-check"></i>Agenda<i class="ph ph-caret-down"></i></p>
+                    <div class="dropdown">
+                        <a href=""><i class="ph ph-calendar-plus"></i>Nova agenda</a>
+                        <hr>
+                        <a href=""><i class="ph ph-calendar-dots"></i>Lista de agendas</a>
+                    </div>
+                </li>
+                <li>
+                    <p><i class="ph-fill ph-clipboard-text"></i>Prontuários<i class="ph ph-caret-down"></i></p>
+                    <div class="dropdown">
+                        <a href=""><i class="ph ph-list-plus"></i>Novo prontuário</a>
+                        <hr>
+                        <a href=""><i class="ph ph-list-numbers"></i>Lista de prontuários</a>
+                    </div>
+                </li>
+            </ul>
+        </header>
+        <main>
+            <form id="formPaciente">
+                <h1>Cadastrar Paciente</h1>
+                <input type="text" id="nome" placeholder="Nome" required>
+                <input type="text" id="cpf" placeholder="CPF">
+                <input type="text" id="telefone" placeholder="Telefone">
+                <input type="email" id="email" placeholder="Email">
+                <input type="date" id="dataNascimento">
+                <input type="text" id="endereco" placeholder="Endereço">
+                <button>
+                    Salvar
+                </button>
+            </form>
+        </main>
+        <!-- <hr>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Email</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="listaPacientes">
+            </tbody>
+        </table> -->
+    </div>
+    <script src="./js/pacientes.js"></script>
+</body>
+
+</html>

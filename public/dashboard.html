@@ -1,100 +1,74 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard</title>
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css" />
     <link rel="stylesheet" href="./css/dashboard.css">
+    <link rel="stylesheet" href="./css/style.css">
 </head>
+
 <body>
-    <aside class="sidebar">
+    <header>
         <h2>PsicoManager</h2>
         <ul>
             <li>
-                <a href="dashboard.html">Início</a>
+                <a href="dashboard.html"><i class="ph-fill ph-house"></i>Início</a>
             </li>
             <li>
-                <a href="pacientes.html">
-
-                    Pacientes
-
-                </a>
-
+                <p><i class="ph-fill ph-users"></i>Pacientes<i class="ph ph-caret-down"></i></p>
+                <div class="dropdown">
+                    <a href="cadastrarPacientes.html"><i class="ph ph-user-plus"></i>Cadastrar paciente</a>
+                    <hr>
+                    <a href=""><i class="ph ph-list-bullets"></i>Lista de pacientes</a>
+                </div>
             </li>
-
             <li>
-
-                <a href="agendamentos.html">
-
-                    Agendamentos
-
-                </a>
-
+                <p><i class="ph-fill ph-calendar-check"></i>Agenda<i class="ph ph-caret-down"></i></p>
+                <div class="dropdown">
+                    <a href=""><i class="ph ph-calendar-plus"></i>Nova agenda</a>
+                    <hr>
+                    <a href=""><i class="ph ph-calendar-dots"></i>Lista de agendas</a>
+                </div>
             </li>
-
             <li>
-
-                <a href="prontuarios.html">
-
-                    Prontuários
-
-                </a>
-
+                <p><i class="ph-fill ph-clipboard-text"></i>Prontuários<i class="ph ph-caret-down"></i></p>
+                <div class="dropdown">
+                    <a href=""><i class="ph ph-list-plus"></i>Novo prontuário</a>
+                    <hr>
+                    <a href=""><i class="ph ph-list-numbers"></i>Lista de prontuários</a>
+                </div>
             </li>
-
-            <li>
-
-                <button id="logoutBtn">
-
-                    Sair
-
-                </button>
-
-            </li>
-
         </ul>
-
-    </aside>
-
+    </header>
     <main>
-
-        <h1>Dashboard</h1>
-
-        <p id="usuarioInfo"></p>
-
-        <div class="cards">
-
-            <div class="card">
-
-                <h3>Pacientes</h3>
-
-                <p id="totalPacientes">0</p>
-
-            </div>
-
-            <div class="card">
-
-                <h3>Agendamentos Hoje</h3>
-
-                <p id="totalConsultas">0</p>
-
-            </div>
-
-            <div class="card">
-
-                <h3>Prontuários</h3>
-
-                <p id="totalProntuarios">0</p>
-
-            </div>
-
+        <div id="title">
+            <h1>Dashboard</h1>
+            <p id="usuarioInfo"></p>
         </div>
-
+        <div class="cards">
+            <div class="card">
+                <h3>Pacientes</h3>
+                <p id="totalPacientes">0</p>
+            </div>
+            <div class="card">
+                <h3>Agendamentos Hoje</h3>
+                <p id="totalConsultas">0</p>
+            </div>
+            <div class="card">
+                <h3>Prontuários</h3>
+                <p id="totalProntuarios">0</p>
+            </div>
+        </div>
     </main>
-
-    <script type="module" src="JS/authGuard.js"></script>
-    <script type="module" src="JS/dashboard.js"></script>
-
+    <script type="module" src="/JS/authGuard.js"></script>
+    <script type="module" src="/JS/dashboard.js"></script>
+    <script type="module" src="/JS/navbar.js"></script>
 </body>
 
 </html>

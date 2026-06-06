@@ -1,0 +1,62 @@
+.container{ 
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: max-content 1fr;
+    grid-template-areas: 
+    "header"
+    "main";
+}
+
+main{
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+input{
+    padding: 18px;
+}
+
+form{
+    border: 1px solid #d1d5db;
+    background-color: white;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+    max-width: 600px;
+    grid-template-areas:
+    "titulo titulo" 
+    "nome nome"
+    "cpf telefone"
+    "email data"
+    "endereco endereco"
+    "button button";
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.116);
+    padding: 40px 30px;
+    border-radius: 10px;
+}
+
+form#formPaciente > h1{
+    grid-area: titulo;
+    color: rgb(0, 109, 93);
+}
+
+#nome{ grid-area: nome; }
+#cpf{ grid-area: cpf; }
+#telefone{ grid-area: telefone; }
+#email{ grid-area: email; }
+#dataNascimento{ grid-area: data; }
+#endereco{ grid-area: endereco; }
+
+button {
+    grid-area: button;
+    background-color: rgb(0, 109, 93);
+    padding: 20px;
+}
+
+button:hover{
+    background-color: rgb(0, 138, 118);
+    transform: translateY(-2px);
+}
