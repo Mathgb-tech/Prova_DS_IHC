@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Prontuários — PsicoManager</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">PsicoManager</div>
+        <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="pacientes.html">Pacientes</a></li>
+            <li><a href="agenda.html">Agenda</a></li>
+            <li><a href="prontuarios.html">Prontuários</a></li>
+            <li><a href="financeiro.html">Financeiro</a></li>
+            <li><a href="planos.html">Planos</a></li>
+            <li><a href="documentos.html">Documentos</a></li>
+            <li><a href="relatorios.html">Relatórios</a></li>
+            <li><a href="convenios.html">Convênios</a></li>
+            <li><a href="tarefas.html">Tarefas</a></li>
+            <li><a href="espacos.html">Espaços</a></li>
+            <li><a href="perfil.html">Perfil</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <div class="topbar d-flex justify-content-between align-items-center">
+            <h4 class="mb-0">Prontuários</h4>
+            <span id="usuarioInfo">Administrador</span>
+        </div>
+
+        <!-- Novo prontuário -->
+        <div class="form-container mb-4">
+            <h5 class="mb-3">Novo Registro de Sessão</h5>
+            <form id="formProntuario">
+                <div class="row g-3">
+                    <div class="col-md-5">
+                        <label class="form-label">Paciente</label>
+                        <select class="form-select" id="paciente_id" required>
+                            <option value="">Selecione o paciente</option>
+                            <option value="1">Maria Silva</option>
+                            <option value="2">João Souza</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">Data da sessão</label>
+                        <input type="date" class="form-control" id="data_sessao" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label class="form-label">Diagnóstico (CID)</label>
+                        <input type="text" class="form-control" id="diagnostico" placeholder="Ex: F41.1">
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label">Anotações da sessão</label>
+                        <textarea class="form-control" id="anotacoes" rows="4" placeholder="Registre as observações clínicas da sessão..." required></textarea>
+                    </div>
+                    <div class="col-12 d-flex justify-content-end">
+                        <button type="submit" class="btn btn-primary px-4">
+                            <i class="bi bi-journal-plus me-1"></i> Salvar Prontuário
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <!-- Lista de prontuários -->
+        <div class="table-container">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h5 class="mb-0">Histórico de Sessões</h5>
+                <select class="form-select w-auto" id="filtroPaciente">
+                    <option value="">Todos os pacientes</option>
+                    <option value="1">Maria Silva</option>
+                    <option value="2">João Souza</option>
+                </select>
+            </div>
+            <table class="table table-hover">
+                <thead>
+                    <tr>
+                        <th>Paciente</th>
+                        <th>Data</th>
+                        <th>Diagnóstico</th>
+                        <th>Anotações</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="listaProntuarios">
+                    <tr>
+                        <td>Maria Silva</td>
+                        <td>10/06/2026</td>
+                        <td>F41.1</td>
+                        <td>Paciente relata melhora nos episódios de ansiedade...</td>
+                        <td>
+                            <button class="btn btn-sm btn-outline-primary me-1"><i class="bi bi-eye"></i></button>
+                            <button class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>João Souza</td>
+                        <td>08/06/2026</td>
+                        <td>F32.0</td>
+                        <td>Sessão inicial de avaliação. Paciente apresenta...</td>
+                        <td>
+                            <button class="btn btn-sm btn-outline-primary me-1"><i class="bi bi-eye"></i></button>
+                            <button class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i></button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="../js/auth.js"></script>
+    <script src="../js/prontuarios.js"></script>
+</body>
+</html>

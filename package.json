@@ -1,0 +1,14 @@
+{
+  "name": "prova_ds_ihc",
+  "version": "1.0.0",
+  "description": "Sistema PsicoManager - API Serverless",
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.107.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

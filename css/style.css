@@ -1,0 +1,135 @@
+:root {
+    --primary: #4f46e5;
+    --secondary: #6366f1;
+    --success: #10b981;
+    --danger: #ef4444;
+    --warning: #f59e0b;
+    --dark: #1e293b;
+    --light: #f8fafc;
+}
+
+body {
+    background: #f1f5f9;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ── Sidebar ── */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    box-shadow: 0 0 15px rgba(0, 0, 0, .08);
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.logo {
+    padding: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--primary);
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    flex-shrink: 0;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 8px 0;
+    margin: 0;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.sidebar ul::-webkit-scrollbar { width: 4px; }
+.sidebar ul::-webkit-scrollbar-track { background: transparent; }
+.sidebar ul::-webkit-scrollbar-thumb { background: #e2e8f0; border-radius: 4px; }
+
+.sidebar ul li { margin: 2px 8px; }
+
+.sidebar ul li a {
+    display: block;
+    padding: 11px 14px;
+    text-decoration: none;
+    color: #334155;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: .2s;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a.active {
+    background: #eef2ff;
+    color: var(--primary);
+    font-weight: 500;
+}
+
+/* ── Layout ── */
+.main-content {
+    margin-left: 240px;
+    padding: 25px;
+}
+
+.topbar {
+    background: white;
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .05);
+}
+
+/* ── Cards ── */
+.card-dashboard {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .08);
+    margin-bottom: 16px;
+}
+
+.card-dashboard h2 { font-weight: bold; }
+
+/* ── Containers ── */
+.table-container {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .08);
+}
+
+.form-container {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .08);
+}
+
+/* ── Status badges ── */
+.status-confirmada { color: #10b981; font-weight: bold; }
+.status-cancelada  { color: #ef4444; font-weight: bold; }
+.status-pendente   { color: #f59e0b; font-weight: bold; }
+
+/* ── Toast ── */
+.toast-fixed {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 9999;
+    min-width: 260px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        flex-direction: column;
+    }
+    .sidebar ul { max-height: 280px; }
+    .main-content { margin-left: 0; }
+}
