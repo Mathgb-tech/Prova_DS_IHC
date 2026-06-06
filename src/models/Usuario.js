@@ -1,7 +1,5 @@
 export default class Usuario {
-
     constructor({
-
         id,
         nome,
         email,

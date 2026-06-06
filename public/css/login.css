@@ -1,0 +1,39 @@
+body{
+    background: url(../assets/imgs/19721.jpg) no-repeat center center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.284);
+    
+}
+
+input{
+    padding: 18px;
+}
+
+button{
+    background-color: rgb(0, 109, 93);
+    padding: 20px;
+}
+
+button:hover{
+    background-color: rgb(0, 138, 118);
+    transform: translateY(-2px);
+}
+
+div.link a{
+    color: rgb(0, 138, 118);
+}
+
+div.link a:hover{
+    color: rgb(0, 109, 93);
+}

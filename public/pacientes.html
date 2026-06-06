@@ -1,95 +1,38 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
-
-<title>Pacientes</title>
-
-<link
-rel="stylesheet"
-href="./css/style.css">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacientes</title>
+    <link rel="stylesheet" href="./css/style.css">
 </head>
-
 <body>
-
-<div class="container">
-
-<h1>Pacientes</h1>
-
-<form id="formPaciente">
-
-<input
-type="text"
-id="nome"
-placeholder="Nome"
-required>
-
-<input
-type="text"
-id="cpf"
-placeholder="CPF">
-
-<input
-type="text"
-id="telefone"
-placeholder="Telefone">
-
-<input
-type="email"
-id="email"
-placeholder="Email">
-
-<input
-type="date"
-id="dataNascimento">
-
-<input
-type="text"
-id="endereco"
-placeholder="Endereço">
-
-<button>
-
-Salvar
-
-</button>
-
-</form>
-
-<hr>
-
-<table>
-
-<thead>
-
-<tr>
-
-<th>Nome</th>
-
-<th>Email</th>
-
-<th>Ações</th>
-
-</tr>
-
-</thead>
-
-<tbody id="listaPacientes">
-
-</tbody>
-
-</table>
-
-</div>
-
-<script src="./js/pacientes.js"></script>
-
+    <div class="container">
+        <h1>Pacientes</h1>
+        <form id="formPaciente">
+            <input type="text" id="nome" placeholder="Nome" required>
+            <input type="text" id="cpf" placeholder="CPF">
+            <input type="text" id="telefone" placeholder="Telefone">
+            <input type="email" id="email" placeholder="Email">
+            <input type="date" id="dataNascimento">
+            <input type="text" id="endereco" placeholder="Endereço">
+            <button>
+                Salvar
+            </button>
+        </form>
+        <hr>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Email</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="listaPacientes">
+            </tbody>
+        </table>
+    </div>
+    <script src="./js/pacientes.js"></script>
 </body>
-
 </html>

@@ -2,123 +2,49 @@
 <html lang="pt-BR">
 
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cadastro</title>
-
-    <link rel="stylesheet"
-        href="./css/style.css">
-
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/cadastro.css">
 </head>
 
 <body>
-
     <div class="container">
-
-        <h1>Criar Conta</h1>
-
-        <form id="formCadastro">
-
-            <input
-                type="text"
-                id="nome"
-                placeholder="Nome Completo"
-                required>
-
-            <input
-                type="email"
-                id="email"
-                placeholder="Email"
-                required>
-
-            <input
-                type="text"
-                id="telefone"
-                placeholder="Telefone">
-
-            <input
-                type="password"
-                id="senha"
-                placeholder="Senha"
-                required>
-
-            <input
-                type="password"
-                id="confirmarSenha"
-                placeholder="Confirmar Senha"
-                required>
-
-            <select id="perfil">
-
-                <option value="PACIENTE">
-                    Paciente
-                </option>
-
-                <option value="PSICOLOGO">
-                    Psicólogo
-                </option>
-
-            </select>
-
-            <!-- PACIENTE -->
-
-            <div id="camposPaciente">
-
-                <input
-                    type="text"
-                    id="cpfPaciente"
-                    placeholder="CPF">
-
-                <input
-                    type="date"
-                    id="dataNascimento">
-
-                <input
-                    type="text"
-                    id="endereco"
-                    placeholder="Endereço">
-
-            </div>
-
-            <!-- PSICÓLOGO -->
-
-            <div
-                id="camposPsicologo"
-                style="display:none">
-
-                <input
-                    type="text"
-                    id="cpfPsicologo"
-                    placeholder="CPF">
-
-                <input
-                    type="text"
-                    id="crp"
-                    placeholder="CRP">
-
-                <input
-                    type="text"
-                    id="especialidade"
-                    placeholder="Especialidade">
-
-            </div>
-
-            <button type="submit">
-
-                Cadastrar
-
-            </button>
-
-        </form>
+        <main>
+            <form id="formCadastro">
+                <h1>Criar Conta no PsicoManager</h1>
+                <input type="text" id="nome" placeholder="Nome Completo" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="text" id="telefone" placeholder="Telefone">
+                <input type="password" id="senha" placeholder="Senha" required>
+                <input type="password" id="confirmarSenha" placeholder="Confirmar Senha" required>
+                <select id="perfil">
+                    <option value="PACIENTE"> Paciente </option>
+                    <option value="PSICOLOGO"> Psicólogo </option>
+                </select>
+                <!-- PACIENTE -->
+                <div id="camposPaciente" class="campos">
+                    <input type="text" id="cpfPaciente" placeholder="CPF">
+                    <input type="date" id="dataNascimento">
+                    <input type="text" id="endereco" placeholder="Endereço">
+                </div>
+                <!-- PSICÓLOGO -->
+                <div id="camposPsicologo" style="display:none" class="campos">
+                    <input type="text" id="cpfPsicologo" placeholder="CPF">
+                    <input type="text" id="crp" placeholder="CRP">
+                    <input type="text" id="especialidade" placeholder="Especialidade">
+                </div>
+                <button type="submit"> Cadastrar</button>
+                <div class="link">
+                    <p>Já possui conta? <a href="/login">Entrar</a></p>
+                </div>
+            </form>
+        </main>
 
     </div>
 
     <script src="JS/cadastro.js"></script>
-
 </body>
 
 </html>
